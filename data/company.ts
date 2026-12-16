@@ -18,17 +18,17 @@ export const company = {
   /** Formato E.164 para el enlace tel: */
   phoneHref: 'tel:+528120943194',
   address: {
-    street: 'C. Epifanio Carreón 631',
-    neighborhood: 'Col. La Alianza',
-    city: 'Monterrey',
+    street: 'Del Girasol 715',
+    neighborhood: 'Col. Los Fresnos I',
+    city: 'Apodaca',
     state: 'Nuevo León',
-    postalCode: '64103',
+    postalCode: '66635',
     country: 'México',
     /** Domicilio completo en una línea (footer, ficha de contacto, schema) */
-    full: 'C. Epifanio Carreón 631, Col. La Alianza, 64103 Monterrey, Nuevo León, México',
+    full: 'Del Girasol 715, Col. Los Fresnos I, 66635 Cdad. Apodaca, Nuevo León, México',
     /** Búsqueda en Google Maps: no fija un negocio, solo el domicilio */
     mapsUrl:
-      'https://www.google.com/maps/search/?api=1&query=C.%20Epifanio%20Carre%C3%B3n%20631%2C%20La%20Alianza%2C%2064103%20Monterrey%2C%20Nuevo%20Le%C3%B3n',
+      'https://www.google.com/maps/search/?api=1&query=Del%20Girasol%20715%2C%20Los%20Fresnos%20I%2C%2066635%20Cdad.%20Apodaca%2C%20N.L.',
   },
   /**
    * Horario de oficina, el mismo que muestra la página de contacto
@@ -41,8 +41,8 @@ export const company = {
   },
   /** Municipios del área metropolitana donde se atiende en sitio */
   serviceCities: [
-    'Monterrey',
     'Apodaca',
+    'Monterrey',
     'Guadalupe',
     'San Nicolás de los Garza',
     'Escobedo',
